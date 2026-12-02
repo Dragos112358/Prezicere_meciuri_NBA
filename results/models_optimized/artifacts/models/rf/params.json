@@ -1,0 +1,8 @@
+{
+  "half_life": 4,
+  "n_estimators": 282,
+  "max_depth": 10,
+  "min_samples_leaf": 31,
+  "max_features": "sqrt",
+  "max_samples": 0.8002030006114977
+}

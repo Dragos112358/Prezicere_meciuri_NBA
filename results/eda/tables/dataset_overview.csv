@@ -1,0 +1,14 @@
+﻿metric,value
+games,47161
+columns,201
+seasons,41
+paired_feature_bases,60
+numeric_columns,193
+date_start,1985-10-31
+date_end,2026-04-12
+home_win_rate,0.5990118954220648
+home_wins,28250
+away_wins,18911
+train_games,44711
+validation_games,1225
+test_games,1225

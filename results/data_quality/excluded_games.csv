@@ -1,0 +1,12 @@
+GAME_ID,SEASON,REASON
+21201214,2012-13,missing_required_boxscore_stats
+22400147,2024-25,invalid_home_away_structure
+22400621,2024-25,invalid_home_away_structure
+22400633,2024-25,invalid_home_away_structure
+22401229,2024-25,invalid_home_away_structure
+22401230,2024-25,invalid_home_away_structure
+22500147,2025-26,invalid_home_away_structure
+22500578,2025-26,invalid_home_away_structure
+22500602,2025-26,invalid_home_away_structure
+22501229,2025-26,invalid_home_away_structure
+22501230,2025-26,invalid_home_away_structure

@@ -1,0 +1,25 @@
+﻿check,status,severity,detail
+GAME_ID unic,PASS,high,duplicate=0
+fara valori lipsa: GAME_ID,PASS,high,missing=0
+fara valori lipsa: GAME_DATE,PASS,high,missing=0
+fara valori lipsa: SEASON,PASS,high,missing=0
+fara valori lipsa: SPLIT,PASS,high,missing=0
+fara valori lipsa: HOME_WIN,PASS,high,missing=0
+fara valori lipsa: MARGIN,PASS,high,missing=0
+HOME_WIN binar,PASS,high,"valori=[0, 1]"
+HOME_WIN concorda cu MARGIN > 0,PASS,high,mismatch=0; MARGIN=0=0
+fara egaluri,PASS,medium,egaluri=0
+SPLIT doar train/val/test,PASS,high,"valori=['test', 'train', 'val']"
+fiecare sezon intr-un singur split,PASS,high,sezoane impartite intre splituri=0
+home si away sunt echipe diferite,PASS,high,aceeasi echipa=0
+ID-uri home/away complete,PASS,high,randuri fara ID=0
+fara valori infinite,PASS,high,infinite=0
+splituri strict cronologice,PASS,high,train.max < val.min: True; val.max < test.min: True
+INJ_BOTH_TEAMS_SUBMITTED concorda cu H/A flags,PASS,medium,mismatch=0
+ambele echipe raportate numai dupa matchup exact,PASS,high,both-submitted fara exact matchup=0
+matchup exact implica fisier D-1 gasit,PASS,high,exact matchup fara fisier=0
+D_* = H_* - A_*,PASS,high,"features verificate=60, esecuri=0; detalii in difference_identity_checks.csv"
+D_INJ_OUT_N disponibil cand ambele echipe raporteaza,PASS,medium,missing in both-submitted games=0
+D_INJ_QD_N disponibil cand ambele echipe raporteaza,PASS,medium,missing in both-submitted games=0
+raportul injury este D-1,PASS,high,"rapoarte verificate=7558, date diferite de D-1=0"
+nu apar box-score features din meciul curent,PASS,high,coloane suspecte=niciuna

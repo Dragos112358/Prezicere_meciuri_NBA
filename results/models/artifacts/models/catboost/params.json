@@ -1,0 +1,9 @@
+{
+  "half_life": 4,
+  "iterations": 437,
+  "depth": 6,
+  "learning_rate": 0.011894484465729513,
+  "l2_leaf_reg": 12.256071507752035,
+  "random_strength": 0.8657669974975726,
+  "bagging_temperature": 1.129314235190102
+}

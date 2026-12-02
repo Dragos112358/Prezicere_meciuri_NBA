@@ -1,0 +1,4 @@
+﻿SEASON,REASON,excluded_games
+2012-13,missing_required_boxscore_stats,1
+2024-25,invalid_home_away_structure,5
+2025-26,invalid_home_away_structure,5

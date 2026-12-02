@@ -11,3 +11,6 @@ venv/
 
 # Intermediate generated dataset
 data/processed/games.csv
+# Large generated files - kept locally, not uploaded to GitHub
+data/processed/games_clean2.csv
+results/elo_simple_rule/elo_rule_predictions.csv

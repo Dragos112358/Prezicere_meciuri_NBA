@@ -1,0 +1,5 @@
+﻿feature,missing_when_both_submitted_pct,missing_when_not_both_submitted_pct,n_both_submitted,n_not_both_submitted
+D_INJ_OUT_N,0.0,100.0,2539,44622
+D_INJ_QD_N,0.0,100.0,2539,44622
+D_INJ_OUT_PREV_MIN_SUM,0.0,100.0,2539,44622
+D_INJ_QD_PREV_MIN_SUM,0.0,100.0,2539,44622

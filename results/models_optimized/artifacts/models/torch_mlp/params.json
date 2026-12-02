@@ -1,0 +1,10 @@
+{
+  "half_life": 8,
+  "layers": 3,
+  "width": 128,
+  "dropout": 0.29316722118557964,
+  "learning_rate": 0.0002695645039575107,
+  "weight_decay": 6.199929568902072e-06,
+  "epochs": 50,
+  "batch_size": 512
+}

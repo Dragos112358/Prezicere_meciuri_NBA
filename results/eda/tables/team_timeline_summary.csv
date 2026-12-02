@@ -1,0 +1,5 @@
+﻿metric,value,interpretation
+team/date duplicates,0,O echipa apare de mai multe ori in aceeasi zi; verifica datele calendaristice.
+team-season groups,1177,Numar de serii echipa-sezon verificate.
+groups with non-unit GP steps,15,Poate indica meciuri filtrate/lipsa; builder-ul elimina intentionat partide fara istoric R5/R10.
+groups whose first GP is above zero,35,Poate fi asteptat dupa filtrarea meciurilor initiale fara R5/R10; nu este singur dovada de leakage.

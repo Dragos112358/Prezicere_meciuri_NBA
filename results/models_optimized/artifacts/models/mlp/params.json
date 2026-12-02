@@ -1,0 +1,9 @@
+{
+  "half_life": null,
+  "layers": 3,
+  "width": 96,
+  "activation": "relu",
+  "alpha": 0.0038955686024789637,
+  "learning_rate": 0.0020350055677496163,
+  "batch_size": 512
+}

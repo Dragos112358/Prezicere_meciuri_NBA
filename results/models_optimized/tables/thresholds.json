@@ -1,0 +1,25 @@
+{
+  "source": "TRAIN walk-forward OOF only",
+  "thresholds": {
+    "logreg_raw": 0.485,
+    "logreg_platt": 0.45999999999999996,
+    "mlp_raw": 0.54,
+    "mlp_platt": 0.51,
+    "rf_raw": 0.49,
+    "rf_platt": 0.48,
+    "et_raw": 0.48,
+    "et_platt": 0.455,
+    "hgb_raw": 0.52,
+    "hgb_platt": 0.475,
+    "lightgbm_raw": 0.505,
+    "lightgbm_platt": 0.49,
+    "catboost_raw": 0.525,
+    "catboost_platt": 0.5,
+    "torch_logreg_raw": 0.535,
+    "torch_logreg_platt": 0.505,
+    "torch_mlp_raw": 0.505,
+    "torch_mlp_platt": 0.505,
+    "ensemble_top3_raw": 0.495,
+    "ensemble_top3_platt": 0.45999999999999996
+  }
+}

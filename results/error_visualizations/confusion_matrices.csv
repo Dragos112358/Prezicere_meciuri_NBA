@@ -1,0 +1,5 @@
+﻿split,threshold_label,threshold,TN,FP,FN,TP
+test,selected,0.535,343,203,184,495
+test,0_50,0.5,308,238,139,540
+val,selected,0.535,328,230,166,501
+val,0_50,0.5,288,270,136,531

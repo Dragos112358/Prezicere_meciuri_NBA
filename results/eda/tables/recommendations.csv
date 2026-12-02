@@ -1,0 +1,6 @@
+﻿priority,topic,finding,action
+LOW,Integritate,Verificarile principale au trecut.,Pastreaza aceasta versiune ca snapshot de referinta.
+MEDIUM,Accidentari,Ambele echipe au trimis raportul in 5.4% din toate meciurile (include era istorica fara rapoarte).,Raporteaza separat acoperirea dupa primul raport D-1 si pastreaza NaN cand echipa nu a trimis raportul; nu transforma lipsa in zero.
+MEDIUM,Model cu accidentari,"Features injury sunt observate numai cand raportarea este suficienta; acoperirea poate fi selectionata, nu aleatoare.",Compara modelul fara injury pe tot testul cu modelul injury doar pe cohorta cu ambele rapoarte. Pastreaza indicatorii de submit separat.
+LOW,PREV_SRS,D_PREV_SRS are 1.17% valori lipsa.,Inspecteaza missing_prev pe echipa/sezon; verifica aliasurile si echipele de expansiune. Imputarea si indicatorul de lipsa se fitaza pe train.
+INFO,Baseline test,Cel mai mic log-loss dintre baseline-urile diagnostice este logit_elo_season_prev_recent_weighted (0.5948).,Nu selecta modelul final dupa test; foloseste validation/walk-forward pentru selectie si test doar o data la final.
